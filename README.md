@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm MAhfuzul Islam Hemel</h1>
+<h1 align="center">Hi 👋, I'm Mahfuzul Islam Hemel</h1>
 <h3 align="center">I am a curious and data-driven professional with a Master of Data Science from University of South Australia and a Bachelor of Computer Science. I like to dig and uncover insights in data, tackle problems, and make teams smarter in decision-making. I am experienced in Python, R, SQL, Excel and Tableau where I enjoy converting complicated information into clear and purposeful stories. Having worked in the IT support industry and project coordination, I also possess technical skills and a hands-on and teamwork aspect to any project. I am constantly ready to know new technologies and apply data to achieve tangible change.</h3>
 
 - 📫 How to reach me **hkau0127@gmail.com**
